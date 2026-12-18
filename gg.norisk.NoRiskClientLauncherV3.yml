@@ -42,13 +42,13 @@ modules:
     sources:
       - type: git
         url: https://github.com/NoRiskClient/noriskclient-launcher
-        tag: v0.6.32-beta.5
+        tag: v0.6.33-beta.5
         x-checker-data:
           type: git
           tag-pattern: ^v(\d+\.\d+\.\d+-beta\.\d+)$
           version-scheme: semantic
           is-main-source: true
-        commit: b42c8a5085d8191aec759f92eb831f1d12ec76a9
+        commit: fae90400a96dc3d8cc31b616a87544d5862218c3
       - cargo-sources.json
       - node-sources.json
     build-options:
